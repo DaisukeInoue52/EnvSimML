@@ -1,0 +1,57 @@
+# macOS / system files
+.DS_Store
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Trained models and serialized estimators
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Large raw pixel datasets
+lb_dataset/pixel_csv/
+lb_dataset_normal/pixel_csv_open/
+
+# Generated latent CSV files
+lb_dataset/latent.csv
+lb_dataset_normal/latent_normal.csv
+
+# Generated training/evaluation outputs
+lb_dataset/ae_full_out/
+lb_dataset/latent_reg_out/
+lb_dataset/compare_out/
+lb_dataset/preview_png/
+lb_dataset/pred_images/
+lb_dataset/ae_demo_out*/
+lb_dataset/mlp_demo_out*/
+lb_dataset/evaluation_out*/
+
+lb_dataset_normal/ae_full_out_normal/
+lb_dataset_normal/latent_reg_out_normal_mlp/
+lb_dataset_normal/evaluation_out*/
+
+evaluation/evaluation_out*/
+
+# Generated CSV reports
+**/pred_latent_sample.csv
+**/ssim_per_case.csv
